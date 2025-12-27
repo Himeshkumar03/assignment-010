@@ -1,0 +1,125 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    padding:15px 40px;
+    background:#ffffff;
+    border-bottom:1px solid #eee;
+}
+
+.logo{
+    color:#222;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+}
+
+.navbar li{
+    margin-left:20px;
+}
+
+.navbar a{
+    color:#333;
+    text-decoration:none;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    min-height:80vh;
+}
+
+.hero-text{
+    flex:1;
+    padding:80px 60px;
+}
+
+.hero-text h1{
+    font-size:48px;
+    color:#222;
+}
+
+.hero-text p{
+    margin:15px 0;
+    color:#555;
+}
+
+.hero-img{
+    flex:1;
+    background:url("https://picsum.photos/800/800?creative") center/cover;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    padding:10px 22px;
+    background:#4f46e5;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:10px;
+}
+
+/* SERVICES */
+.services{
+    padding:50px 20px;
+    background:#f9f9f9;
+    text-align:center;
+}
+
+.service-cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.card{
+    width:250px;
+    background:white;
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* CTA */
+.cta{
+    padding:40px 20px;
+    text-align:center;
+    background:#4f46e5;
+    color:white;
+}
+
+/* FOOTER */
+.footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:12px;
+}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+    .hero{
+        flex-direction:column;
+    }
+
+    .hero-img{
+        height:300px;
+    }
+
+    .hero-text{
+        padding:40px 20px;
+        text-align:center;
+    }
+}
